@@ -1,5 +1,7 @@
 # 🏯 OpenSRO
 
+> **Fork cá nhân (nhánh `my-setup`).** Cài lại trên máy mới: xem [RESTORE.md](RESTORE.md). Code giống hệt upstream commit `5d43ef307` (tag `known-good-5d43ef307`).
+
 [![Discord](https://img.shields.io/discord/1521398829260210337?label=Discord&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/RUua9HY657)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
 
